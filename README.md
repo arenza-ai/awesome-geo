@@ -91,6 +91,7 @@ Listed alphabetically. Inclusion is not endorsement — pricing, coverage, and f
 - [r/SEO](https://www.reddit.com/r/SEO/) — long-running SEO subreddit; AI search threads frequent.
 - [r/agency](https://www.reddit.com/r/agency/) — agency-side discussion including GEO tooling decisions.
 - [Indie Hackers — AI search](https://www.indiehackers.com/) — independent SaaS perspective.
+- [The GEO Community](https://thegeocommunity.com/) — Community for GEO practitioners with guided learning paths, technical guides, and AI search experiments.
 
 ## Contributing
 
