@@ -38,6 +38,7 @@ Listed alphabetically. Inclusion is not endorsement — pricing, coverage, and f
 - [AthenaHQ](https://athenahq.ai) — AI visibility analytics for marketing teams.
 - [BrandRank.AI](https://brandrank.ai) — brand mention tracking across LLMs.
 - [Daydream](https://withdaydream.com) — AI search marketing platform.
+- [FactsForAI](https://factsforai.com) — checks what ChatGPT, Claude, Gemini and Perplexity say about a local business against its real hours, prices and address, and generates fixes; includes a free remote MCP server.
 - [Goodie](https://goodie.ai) — AI search optimization and answer engine analytics.
 - [Otterly.ai](https://otterly.ai) — early-mover (2023) tool for tracking brand mentions in AI search.
 - [Peec AI](https://peec.ai) — Berlin-based AI visibility platform with agency focus.
