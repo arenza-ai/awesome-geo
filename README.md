@@ -37,7 +37,7 @@ Listed alphabetically. Inclusion is not endorsement — pricing, coverage, and f
 - [Arenza](https://arenza.ai) — multi-LLM (ChatGPT, Claude, Gemini, Perplexity, Copilot, Grok) visibility + accuracy platform built agency-first. Multi-brand portfolio, white-label reports, MCP server, public REST API. Bilingual (en + zh).
 - [AthenaHQ](https://athenahq.ai) — AI visibility analytics for marketing teams.
 - [BrandRank.AI](https://brandrank.ai) — brand mention tracking across LLMs.
-- [CrawlCheck](https://crawlcheck.io/) — free scan that requests a page as a browser and as named AI crawlers and reports what each one receives, with a public API.
+- [CrawlCheck](https://crawlcheck.io/) — Compares page responses to browser and simulated AI crawler requests from its own network.
 - [Daydream](https://withdaydream.com) — AI search marketing platform.
 - [Goodie](https://goodie.ai) — AI search optimization and answer engine analytics.
 - [Otterly.ai](https://otterly.ai) — early-mover (2023) tool for tracking brand mentions in AI search.
