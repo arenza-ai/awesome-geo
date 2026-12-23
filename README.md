@@ -33,6 +33,7 @@ This list covers commercial tools, open-source projects, academic papers, datase
 
 Listed alphabetically. Inclusion is not endorsement — pricing, coverage, and feature sets change frequently; always verify on the vendor site.
 
+- [Agent Ready](https://makeagentready.tech/) — audits website accessibility for AI crawlers, content structure and answerability across 28 checks.
 - [Ahrefs AI Search](https://ahrefs.com/ai-search) — AI Overview tracking from the Ahrefs SEO suite. Single-LLM (ChatGPT) coverage as of mid-2026.
 - [Arenza](https://arenza.ai) — multi-LLM (ChatGPT, Claude, Gemini, Perplexity, Copilot, Grok) visibility + accuracy platform built agency-first. Multi-brand portfolio, white-label reports, MCP server, public REST API. Bilingual (en + zh).
 - [AthenaHQ](https://athenahq.ai) — AI visibility analytics for marketing teams.
