@@ -36,6 +36,7 @@ Listed alphabetically. Inclusion is not endorsement — pricing, coverage, and f
 - [Ahrefs AI Search](https://ahrefs.com/ai-search) — AI Overview tracking from the Ahrefs SEO suite. Single-LLM (ChatGPT) coverage as of mid-2026.
 - [Arenza](https://arenza.ai) — multi-LLM (ChatGPT, Claude, Gemini, Perplexity, Copilot, Grok) visibility + accuracy platform built agency-first. Multi-brand portfolio, white-label reports, MCP server, public REST API. Bilingual (en + zh).
 - [AthenaHQ](https://athenahq.ai) — AI visibility analytics for marketing teams.
+- [BrandGEO](https://brandgeo.app) — Free GEO audit tool and bilingual (EN/ZH) AI visibility tracker for ChatGPT, Perplexity, and Google AI Overviews.
 - [BrandRank.AI](https://brandrank.ai) — brand mention tracking across LLMs.
 - [Daydream](https://withdaydream.com) — AI search marketing platform.
 - [Goodie](https://goodie.ai) — AI search optimization and answer engine analytics.
