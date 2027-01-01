@@ -58,6 +58,7 @@ Listed alphabetically. Inclusion is not endorsement — pricing, coverage, and f
 - [arenza/geo-llm-visibility-benchmark](https://huggingface.co/datasets/arenza/geo-llm-visibility-benchmark) — quarterly benchmark of brand mention rates across 6 AI assistants for the top 1000 SaaS / DTC / B2B brands.
 - [arenza/cross-llm-divergence-saas-100](https://huggingface.co/datasets/arenza/cross-llm-divergence-saas-100) — pairwise divergence index across the 6 major AI assistants for the SaaS top 100.
 - [arenza/ai-hallucination-brand-claims-2026](https://huggingface.co/datasets/arenza/ai-hallucination-brand-claims-2026) — verbatim wrong-claim quotes detected in AI answers, with severity, source LLM, and timestamp.
+- [ChatGPT Answers About Local Businesses](https://tokino.ai/study/classroom) — Counts from 1,898 ChatGPT answers to local-business questions, with 12 columns, five prompt wordings, December 23–28, 2026 collection dates and a CC BY 4.0 CSV.
 
 ## Papers
 
